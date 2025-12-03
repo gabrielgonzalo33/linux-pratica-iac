@@ -40,3 +40,4 @@ chmod 777 /publico
 
 echo "Fim..."
 
+# comentario novo
